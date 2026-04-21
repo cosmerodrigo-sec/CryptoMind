@@ -16,9 +16,9 @@ Não existem dicas. Não existem erros explicados. Só você e a mensagem.
 
 ## Screenshots
 
-![Menu](screenshots/menu.png)
+![Menu](menu.png)
 
-![Fase 1](screenshots/fase1.png)
+![Fase 1](fase1.png)
 
 ---
 
